@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "start": "2004-01-19",
   "base": "EUR",
   "benchmark": "equal",
@@ -13,32 +13,32 @@
     "carry": true
   },
   "strategy": {
-    "days": 5858,
-    "years": 23.246032,
-    "total": 0.779199,
-    "cagr": 0.025095,
-    "vol": 0.046401,
-    "sharpe": 0.557378,
-    "sortino": 0.813042,
+    "days": 5859,
+    "years": 23.25,
+    "total": 0.779896,
+    "cagr": 0.025108,
+    "vol": 0.046397,
+    "sharpe": 0.557693,
+    "sortino": 0.813502,
     "max_dd": -0.111475,
-    "calmar": 0.225119,
+    "calmar": 0.225235,
     "worst_day": -0.017429,
-    "hit_rate": 0.521168
+    "hit_rate": 0.521249
   },
   "benchmark_metrics": {
-    "days": 5858,
-    "years": 23.246032,
-    "total": 0.714246,
-    "cagr": 0.023456,
-    "vol": 0.043916,
-    "sharpe": 0.549917,
-    "sortino": 0.805703,
+    "days": 5859,
+    "years": 23.25,
+    "total": 0.714451,
+    "cagr": 0.023458,
+    "vol": 0.043913,
+    "sharpe": 0.549986,
+    "sortino": 0.805805,
     "max_dd": -0.107216,
-    "calmar": 0.218779,
+    "calmar": 0.21879,
     "worst_day": -0.019086,
-    "hit_rate": 0.523558
+    "hit_rate": 0.523639
   },
-  "turnover_pa": 2.015946,
+  "turnover_pa": 2.016168,
   "annual_returns": [
     {
       "year": 2004,
@@ -174,65 +174,74 @@
     },
     {
       "year": 2026,
-      "strategy": 0.081642,
-      "benchmark": 0.072356,
-      "diff": 0.009286
+      "strategy": 0.082066,
+      "benchmark": 0.072484,
+      "diff": 0.009582
     }
   ],
   "currencies": [
     {
       "code": "CNY",
       "name": "Chinesischer Renminbi",
-      "price": 0.137984,
-      "zscore": 2.201263,
-      "factor": 0.076798,
+      "price": 0.137569,
+      "zscore": 2.114669,
+      "factor": 0.054308,
       "base_weight": 0.090909,
-      "weight": 0.011315
+      "weight": 0.008896
     },
     {
       "code": "NOK",
       "name": "Norwegische Krone",
-      "price": 0.093341,
-      "zscore": 1.910167,
-      "factor": 0.030945,
+      "price": 0.093577,
+      "zscore": 1.98666,
+      "factor": 0.031389,
       "base_weight": 0.090909,
-      "weight": 0.003231
+      "weight": 0.003584
     },
     {
       "code": "GBP",
       "name": "Britisches Pfund",
-      "price": 1.197745,
-      "zscore": 1.560876,
-      "factor": 0.234456,
+      "price": 1.196982,
+      "zscore": 1.521052,
+      "factor": 0.236141,
       "base_weight": 0.090909,
-      "weight": 0.026734
+      "weight": 0.027158
     },
     {
       "code": "CHF",
       "name": "Schweizer Franken",
-      "price": 1.092539,
-      "zscore": 1.42556,
-      "factor": 0.395352,
+      "price": 1.087785,
+      "zscore": 1.239896,
+      "factor": 0.394841,
       "base_weight": 0.090909,
-      "weight": 0.04578
+      "weight": 0.045796
     },
     {
       "code": "USD",
       "name": "US-Dollar",
-      "price": 0.91794,
-      "zscore": 0.476494,
-      "factor": 0.898794,
+      "price": 0.91684,
+      "zscore": 0.446126,
+      "factor": 0.874155,
       "base_weight": 0.090909,
-      "weight": 0.106669
+      "weight": 0.104113
     },
     {
       "code": "AUD",
       "name": "Australischer Dollar",
-      "price": 0.606822,
-      "zscore": 0.272065,
-      "factor": 0.800948,
+      "price": 0.609642,
+      "zscore": 0.39756,
+      "factor": 0.808626,
       "base_weight": 0.090909,
-      "weight": 0.091164
+      "weight": 0.092779
+    },
+    {
+      "code": "SEK",
+      "name": "Schwedische Krone",
+      "price": 0.089317,
+      "zscore": 0.113146,
+      "factor": 0.894213,
+      "base_weight": 0.090909,
+      "weight": 0.101017
     },
     {
       "code": "EUR",
@@ -241,43 +250,34 @@
       "zscore": 0.0,
       "factor": 1.0,
       "base_weight": 0.090909,
-      "weight": 0.115583
-    },
-    {
-      "code": "SEK",
-      "name": "Schwedische Krone",
-      "price": 0.089031,
-      "zscore": -0.005415,
-      "factor": 0.872071,
-      "base_weight": 0.090909,
-      "weight": 0.097846
+      "weight": 0.115836
     },
     {
       "code": "CAD",
       "name": "Kanadischer Dollar",
-      "price": 0.642905,
-      "zscore": -0.420674,
-      "factor": 1.326064,
+      "price": 0.643081,
+      "zscore": -0.413073,
+      "factor": 1.310756,
       "base_weight": 0.090909,
-      "weight": 0.15465
+      "weight": 0.153606
     },
     {
       "code": "JPY",
       "name": "Japanischer Yen",
-      "price": 0.00575,
-      "zscore": -0.621099,
-      "factor": 1.369543,
+      "price": 0.005735,
+      "zscore": -0.654292,
+      "factor": 1.361402,
       "base_weight": 0.090909,
-      "weight": 0.159205
+      "weight": 0.158642
     },
     {
       "code": "NZD",
       "name": "Neuseeland-Dollar",
-      "price": 0.498258,
-      "zscore": -1.317612,
-      "factor": 1.627932,
+      "price": 0.499069,
+      "zscore": -1.286846,
+      "factor": 1.630362,
       "base_weight": 0.090909,
-      "weight": 0.187823
+      "weight": 0.188573
     }
   ]
 }
