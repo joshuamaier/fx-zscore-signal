@@ -6,7 +6,7 @@ status: entwurf
 
 # Währungsquote: Was, wenn man teure Währungen untergewichtet?
 
-*Stand 01.12.2026*
+*Stand 02.12.2026*
 
 Wer als Euro-Anleger in Fremdwährungen investiert, hat meist ein festes Währungsgewicht im Kopf. Die Frage
 dieses Beitrags: **Lohnt es sich, dieses Gewicht zu verschieben, sobald eine Währung im Vergleich zu ihrer eigenen
@@ -42,11 +42,11 @@ und Neuseeland-Dollar sowie Schwedischer und Norwegischer Krone. Vergleichsmaßs
 
 ## Ergebnis: Kennzahlen im Überblick
 
-19.01.2004 bis 01.12.2026 (23,2 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
+19.01.2004 bis 02.12.2026 (23,3 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
 
 | Kennzahl | Währungsquote | Gleichgewichteter Korb |
 |---|---:|---:|
-| Gesamtrendite | +78,0 % | +71,4 % |
+| Gesamtrendite | +78,1 % | +71,6 % |
 | Rendite p. a. | +2,51 % | +2,35 % |
 | Volatilität p. a. | 4,6 % | 4,4 % |
 | Sharpe-Ratio | 0,56 | 0,55 |
@@ -55,7 +55,7 @@ und Neuseeland-Dollar sowie Schwedischer und Norwegischer Krone. Vergleichsmaßs
 | Calmar-Ratio | 0,23 | 0,22 |
 | Schlechtester Tag | −1,74 % | −1,91 % |
 
-Die Währungsquote erzielt 2,51 % pro Jahr, der Korb 2,35 % – ein Vorsprung von 0,17 Prozentpunkten. Die Sharpe-Ratio liegt bei 0,56 gegenüber 0,55, der maximale Drawdown bei −11,1 % gegenüber −10,7 % (die Strategie fällt tiefer).
+Die Währungsquote erzielt 2,51 % pro Jahr, der Korb 2,35 % – ein Vorsprung von 0,16 Prozentpunkten. Die Sharpe-Ratio liegt bei 0,56 gegenüber 0,55, der maximale Drawdown bei −11,1 % gegenüber −10,7 % (die Strategie fällt tiefer).
 
 **Wie man die Kennzahlen liest:**
 
@@ -80,9 +80,9 @@ Die Währungsquote erzielt 2,51 % pro Jahr, der Korb 2,35 % – ein Vorsprung vo
 
 ## Und heute?
 
-Am 01.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+9,8 pp), Japanischer Yen (+6,8 pp), Kanadischer Dollar (+6,3 pp) **übergewichtet** und in Norwegische Krone (−8,7 pp), Chinesischer Renminbi (−8,2 pp), Britisches Pfund (−6,4 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,11), am „billigsten“ Neuseeland-Dollar (z = −1,29).
+Am 02.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+9,9 pp), Japanischer Yen (+6,7 pp), Kanadischer Dollar (+6,2 pp) **übergewichtet** und in Norwegische Krone (−8,7 pp), Chinesischer Renminbi (−8,5 pp), Britisches Pfund (−6,3 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,26), am „billigsten“ Neuseeland-Dollar (z = −1,27).
 
-In den letzten vier Wochen gegenüber dem Euro am stärksten: US-Dollar (+2,8 %), am schwächsten: Norwegische Krone (−2,9 %).
+In den letzten vier Wochen gegenüber dem Euro am stärksten: Chinesischer Renminbi (+3,2 %), am schwächsten: Norwegische Krone (−3,4 %).
 
 ## Nachbauen
 
