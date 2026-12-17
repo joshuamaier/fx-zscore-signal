@@ -15,26 +15,26 @@
   "strategy": {
     "days": 5870,
     "years": 23.293651,
-    "total": 0.779525,
-    "cagr": 0.025051,
+    "total": 0.77955,
+    "cagr": 0.025052,
     "vol": 0.046359,
-    "sharpe": 0.556909,
-    "sortino": 0.812362,
+    "sharpe": 0.556921,
+    "sortino": 0.812381,
     "max_dd": -0.111475,
-    "calmar": 0.224726,
+    "calmar": 0.224731,
     "worst_day": -0.017429,
     "hit_rate": 0.521295
   },
   "benchmark_metrics": {
     "days": 5870,
     "years": 23.293651,
-    "total": 0.712429,
-    "cagr": 0.023361,
+    "total": 0.712442,
+    "cagr": 0.023362,
     "vol": 0.04388,
-    "sharpe": 0.548225,
-    "sortino": 0.803188,
+    "sharpe": 0.548232,
+    "sortino": 0.803199,
     "max_dd": -0.107216,
-    "calmar": 0.217892,
+    "calmar": 0.217895,
     "worst_day": -0.019086,
     "hit_rate": 0.52368
   },
@@ -174,9 +174,9 @@
     },
     {
       "year": 2026,
-      "strategy": 0.081841,
-      "benchmark": 0.07122,
-      "diff": 0.010621
+      "strategy": 0.081856,
+      "benchmark": 0.071228,
+      "diff": 0.010628
     }
   ],
   "currencies": [
