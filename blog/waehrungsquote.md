@@ -6,7 +6,7 @@ status: entwurf
 
 # Währungsquote: Was, wenn man teure Währungen untergewichtet?
 
-*Stand 22.12.2026*
+*Stand 23.12.2026*
 
 Wer als Euro-Anleger in Fremdwährungen investiert, hat meist ein festes Währungsgewicht im Kopf. Die Frage
 dieses Beitrags: **Lohnt es sich, dieses Gewicht zu verschieben, sobald eine Währung im Vergleich zu ihrer eigenen
@@ -42,15 +42,15 @@ und Neuseeland-Dollar sowie Schwedischer und Norwegischer Krone. Vergleichsmaßs
 
 ## Ergebnis: Kennzahlen im Überblick
 
-19.01.2004 bis 22.12.2026 (23,3 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
+19.01.2004 bis 23.12.2026 (23,3 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
 
 | Kennzahl | Währungsquote | Gleichgewichteter Korb |
 |---|---:|---:|
-| Gesamtrendite | +79,3 % | +72,6 % |
+| Gesamtrendite | +79,4 % | +72,7 % |
 | Rendite p. a. | +2,54 % | +2,37 % |
 | Volatilität p. a. | 4,6 % | 4,4 % |
 | Sharpe-Ratio | 0,56 | 0,56 |
-| Sortino-Ratio | 0,82 | 0,81 |
+| Sortino-Ratio | 0,82 | 0,82 |
 | Max. Drawdown | −11,1 % | −10,7 % |
 | Calmar-Ratio | 0,23 | 0,22 |
 | Schlechtester Tag | −1,74 % | −1,91 % |
@@ -67,9 +67,9 @@ Die Währungsquote erzielt 2,54 % pro Jahr, der Korb 2,37 % – ein Vorsprung vo
 
 ## Was der Test einrechnet – und was nicht
 
-**Zinsen (Carry):** Jede Währung verdient zusätzlich ihren Leitzins (Notenbank-Leitzinsen der BIS, täglich abgerufen). Ohne Zinsen lägen Währungsquote und Korb bei 0,63 % bzw. 0,30 % pro Jahr, mit Zinsen bei 2,54 % bzw. 2,37 %. Die Sharpe-Ratio ist eine Bruttogröße ohne Abzug eines risikolosen Zinses.
+**Zinsen (Carry):** Jede Währung verdient zusätzlich ihren Leitzins (Notenbank-Leitzinsen der BIS, täglich abgerufen). Ohne Zinsen lägen Währungsquote und Korb bei 0,64 % bzw. 0,30 % pro Jahr, mit Zinsen bei 2,54 % bzw. 2,37 %. Die Sharpe-Ratio ist eine Bruttogröße ohne Abzug eines risikolosen Zinses.
 
-**Kosten:** Die Strategie schichtet um – pro Jahr wird das 2,0-Fache des Korbwerts bewegt. Gerechnet ist mit 5 Basispunkten je Umschichtung: Ohne Kosten läge die Rendite p. a. bei 2,64 % und die Sharpe-Ratio bei 0,58, mit Kosten bei 2,54 % bzw. 0,56. Der Korb selbst wird nicht umgeschichtet und trägt keine Kosten.
+**Kosten:** Die Strategie schichtet um – pro Jahr wird das 2,0-Fache des Korbwerts bewegt. Gerechnet ist mit 5 Basispunkten je Umschichtung: Ohne Kosten läge die Rendite p. a. bei 2,64 % und die Sharpe-Ratio bei 0,59, mit Kosten bei 2,54 % bzw. 0,56. Der Korb selbst wird nicht umgeschichtet und trägt keine Kosten.
 
 - **Parameter:** Die Einstellungen wurden nicht auf die Vergangenheit optimiert. Wer Lookback, Kappung und
   Glättung im Nachhinein so wählt, dass der Backtest gut aussieht, begeht genau den Fehler, den man vermeiden will.
@@ -80,9 +80,9 @@ Die Währungsquote erzielt 2,54 % pro Jahr, der Korb 2,37 % – ein Vorsprung vo
 
 ## Und heute?
 
-Am 22.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+10,0 pp), Japanischer Yen (+6,2 pp), Kanadischer Dollar (+4,3 pp) **übergewichtet** und in Chinesischer Renminbi (−9,1 pp), Norwegische Krone (−8,4 pp), Britisches Pfund (−6,1 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,46), am „billigsten“ Neuseeland-Dollar (z = −1,11).
+Am 23.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+10,0 pp), Japanischer Yen (+6,2 pp), Kanadischer Dollar (+4,2 pp) **übergewichtet** und in Chinesischer Renminbi (−9,1 pp), Norwegische Krone (−8,4 pp), Britisches Pfund (−6,0 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,50), am „billigsten“ Neuseeland-Dollar (z = −1,10).
 
-In den letzten vier Wochen gegenüber dem Euro am stärksten: Kanadischer Dollar (+2,4 %), am schwächsten: Schweizer Franken (−0,7 %).
+In den letzten vier Wochen gegenüber dem Euro am stärksten: US-Dollar (+2,7 %), am schwächsten: Schweizer Franken (−0,7 %).
 
 ## Nachbauen
 
