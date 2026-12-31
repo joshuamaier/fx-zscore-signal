@@ -6,7 +6,7 @@ status: entwurf
 
 # Währungsquote: Was, wenn man teure Währungen untergewichtet?
 
-*Stand 30.12.2026*
+*Stand 31.12.2026*
 
 Wer als Euro-Anleger in Fremdwährungen investiert, hat meist ein festes Währungsgewicht im Kopf. Die Frage
 dieses Beitrags: **Lohnt es sich, dieses Gewicht zu verschieben, sobald eine Währung im Vergleich zu ihrer eigenen
@@ -42,11 +42,11 @@ und Neuseeland-Dollar sowie Schwedischer und Norwegischer Krone. Vergleichsmaßs
 
 ## Ergebnis: Kennzahlen im Überblick
 
-19.01.2004 bis 30.12.2026 (23,3 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
+19.01.2004 bis 31.12.2026 (23,3 Jahre). Einstellungen: Lookback 4 Jahre, Kappung 2,00σ, Glättung 15 Tage, Versatz 1 Tag(e), Kosten 5 bp, mit Carry.
 
 | Kennzahl | Währungsquote | Gleichgewichteter Korb |
 |---|---:|---:|
-| Gesamtrendite | +80,0 % | +73,4 % |
+| Gesamtrendite | +80,1 % | +73,6 % |
 | Rendite p. a. | +2,55 % | +2,39 % |
 | Volatilität p. a. | 4,6 % | 4,4 % |
 | Sharpe-Ratio | 0,57 | 0,56 |
@@ -80,9 +80,9 @@ Die Währungsquote erzielt 2,55 % pro Jahr, der Korb 2,39 % – ein Vorsprung vo
 
 ## Und heute?
 
-Am 30.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+9,9 pp), Japanischer Yen (+6,2 pp), Kanadischer Dollar (+4,1 pp) **übergewichtet** und in Chinesischer Renminbi (−9,1 pp), Norwegische Krone (−8,6 pp), Britisches Pfund (−5,8 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,85), am „billigsten“ Neuseeland-Dollar (z = −1,04).
+Am 31.12.2026 ist der Korb am stärksten in Neuseeland-Dollar (+9,9 pp), Japanischer Yen (+6,2 pp), Kanadischer Dollar (+4,1 pp) **übergewichtet** und in Chinesischer Renminbi (−9,1 pp), Norwegische Krone (−8,6 pp), Britisches Pfund (−5,8 pp) **untergewichtet**. Am „teuersten“ gegenüber dem eigenen Vierjahres-Verlauf ist Chinesischer Renminbi (z = 2,86), am „billigsten“ Neuseeland-Dollar (z = −1,05).
 
-In den letzten vier Wochen gegenüber dem Euro am stärksten: US-Dollar (+2,8 %), am schwächsten: Schweizer Franken (−0,6 %).
+In den letzten vier Wochen gegenüber dem Euro am stärksten: US-Dollar (+3,0 %), am schwächsten: Schwedische Krone (−0,3 %).
 
 ## Nachbauen
 
